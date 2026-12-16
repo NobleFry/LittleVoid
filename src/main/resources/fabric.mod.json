@@ -3,13 +3,13 @@
 	"id": "modid",
 	"version": "${version}",
 	"name": "Little Void",
-	"description": "This is a dimension expansion",
+	"description": "This is a dimension expansion mod",
 	"authors": [
 		"Noble Fry"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/NobleFry/LittleVoid"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/modid/icon.png",
